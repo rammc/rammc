@@ -1,219 +1,62 @@
-<div align="center">
-
 # Christopher Ramm
 
-### Enterprise architect. Indie builder.
+**Enterprise architect. Indie builder.**
 
-DCX CTO Germany @ Capgemini &nbsp;·&nbsp; Salesforce CTA &nbsp;·&nbsp; Salesforce MVP '25 & '26
+DCX CTO Germany at Capgemini · Salesforce CTA · Salesforce MVP '25 & '26
 
-[**cramm.dev**](https://cramm.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/cramm/) &nbsp;·&nbsp; [Medium](https://medium.com/@christopherramm) &nbsp;·&nbsp; [Speaking](https://cramm.dev/speaking.html)
+I design Salesforce and AI architectures for large enterprises, and I ship native apps on the side. The architecture work gives the apps their rigor. Shipping products keeps the architecture advice grounded.
 
-</div>
+[cramm.dev](https://cramm.dev) · [LinkedIn](https://www.linkedin.com/in/cramm/) · [Medium](https://medium.com/@christopherramm) · [Speaking](https://cramm.dev/speaking.html)
 
----
+## Currently
 
-By day, I lead digital customer experience strategy as DCX CTO Germany at Capgemini, advising C-level stakeholders on Salesforce architecture, AI adoption, and platform transformation across Automotive, Manufacturing, Financial Services, and Public Sector.
+- **Building** [sf-deploy-doctor](https://github.com/rammc/sf-deploy-doctor), an open source agent that reads a failed Salesforce deployment and reports what broke, who has to act, and what to do next.
+- **Speaking next** at DevOps Dreamin in London on January 28, 2027, with two sessions: AI-generated end-to-end tests as a quality gate in an enterprise pipeline, and *Design a DevOps Strategy for Multi-Org Implementations*. Details on [cramm.dev](https://cramm.dev/speaking.html).
+- **Writing** for [Capgemini Salesforce Architects](https://medium.com/capgemini-salesforce-architects) on Medium.
 
-By night, I build native apps that solve real problems with clean code, thoughtful UX, and zero compromises on privacy.
+## Open source
 
-In between, you'll find me in the Salesforce architect community: speaking at Dreamforce, TDX and community events, writing for Capgemini Salesforce Architects on Medium, and coaching architects on their path to CTA certification. Both worlds feed each other: enterprise-grade architectural rigor goes into every app I ship, and hands-on product engineering keeps my architecture advice grounded in reality.
+**Agentic engineering**
 
-🎤 *Next up: **Governing AI at Enterprise Scale** @ Dreamforce 2026*
+- [**sf-deploy-doctor**](https://github.com/rammc/sf-deploy-doctor): Diagnoses failed Salesforce deployments in GitHub Actions and checks pull requests before they deploy. Read-only agentic workflows, no org access.
+- [**vault-cockpit**](https://github.com/rammc/vault-cockpit): Local cockpit for the open questions and decisions of an LLM-maintained wiki. You answer and decide, Claude Code works the answers in. [Article](https://medium.com/@christopherramm/my-second-brain-has-a-cockpit-now-claude-does-the-driving-865bc6f4144b)
+- [**salesforce-agent-script**](https://github.com/rammc/salesforce-agent-script): A Claude Skill with source-grounded knowledge of Agentforce Agent Script: syntax, patterns, antipatterns.
+
+**Salesforce architecture**
+
+- [**data360-credit-calculator**](https://github.com/rammc/data360-credit-calculator): Open source estimator for Data 360 credit consumption, based on the official rate card. Single-file static app.
+- [**Dreamforce-2026-Salesforce-DevOps-Multi-Org**](https://github.com/rammc/Dreamforce-2026-Salesforce-DevOps-Multi-Org): Session blueprint for repo-driven Salesforce delivery across multiple orgs with GitHub Actions.
+- [**sf-react-pipeline-kanban**](https://github.com/rammc/sf-react-pipeline-kanban): Sales pipeline Kanban built with React on Salesforce Multi-Framework (Beta). A teaching repo for LWC developers new to React.
+
+[All repositories →](https://github.com/rammc?tab=repositories)
 
 ## Apps
 
-| App | What it does | Stack | Status |
+| App | What it does | Platform | Get it |
 |---|---|---|---|
-| [**Miasanrot**](https://miasanrot.de) | FC Bayern community: news, live ticker, podcast, forum, AI-powered reading recommendations | iOS · watchOS · Android · SwiftUI · Jetpack Compose | 🟢 Live: [iOS](https://apps.apple.com/de/app/miasanrot/id6759221036) · [Android](https://play.google.com/store/apps/details?id=de.miasanrot.app) |
-| [**MilesLeft**](https://milesleft.app) | Running shoe wear tracker with biomechanical load algorithm | iOS · SwiftUI · SwiftData · HealthKit · Swift Charts | 🟢 [Live](https://apps.apple.com/de/app/milesleft/id6762114340) |
-| [**bauchgut**](https://bauchgut.app) | Food intolerance companion: 900+ foods, barcode scanner, OCR | iOS · SwiftUI · SwiftData | 🟡 Coming Soon |
-| [**ThermaSync**](https://cramm.dev#apps) | CORE 2 thermal sensor companion: live core temp, heat zones, HealthKit workout merge | watchOS · iOS · BLE · HealthKit | 🟡 Coming Soon |
-| [**kudamm'31**](https://kudamm31.berlin) | Location-based audiowalk about the antisemitic pogrom on Berlin's Kurfürstendamm: 40 stations, eyewitness accounts, historic map time-layer | iOS · SwiftUI · SwiftData · GPS Geofencing | 🟢 [Live](https://apps.apple.com/de/app/kudamm31/id6761732329) |
-| [**actari**](https://github.com/rammc/actari) | Local research companion for the U.S. National Archives Catalog: bulk-download record series as PDF, optional OCR, local library. Not affiliated with NARA. | macOS · Python · FastAPI · PyInstaller | 🟢 Live |
+| [**Miasanrot**](https://miasanrot.de) | FC Bayern community: news, live ticker, podcast, forum | iOS · watchOS · Android | [App Store](https://apps.apple.com/de/app/miasanrot/id6759221036) · [Google Play](https://play.google.com/store/apps/details?id=de.miasanrot.app) |
+| [**MilesLeft**](https://milesleft.app) | Running shoe wear tracker with a biomechanical load model | iOS | [App Store](https://apps.apple.com/de/app/milesleft/id6762114340) |
+| [**kudamm'31**](https://kudamm31.berlin) | Location-based audiowalk about the 1931 antisemitic pogrom on Berlin's Kurfürstendamm | iOS | [App Store](https://apps.apple.com/de/app/kudamm31/id6761732329) |
+| [**actari**](https://github.com/rammc/actari) | Local research companion for the U.S. National Archives Catalog. Not affiliated with NARA. | macOS | [GitHub](https://github.com/rammc/actari) |
 
-All apps share the same DNA: **native, privacy-first, offline-first, zero third-party trackers.**
+Native, privacy-first, offline-first, no third-party trackers.
 
-## Featured Repositories
+## Talks and writing
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧭 <a href="https://github.com/rammc/vault-cockpit">vault-cockpit</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/vault-cockpit?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/Python-3572A5?style=flat&logo=python&logoColor=white&labelColor=111820" alt="Python" />
-        <img src="https://img.shields.io/badge/Claude_Code-Skill-4A9EE5?style=flat&labelColor=111820" alt="Claude Code Skill" />
-        <img src="https://img.shields.io/badge/MIT-License-green?style=flat&labelColor=111820" alt="MIT License" />
-      </p>
-      <p>Local <b>cockpit for the open questions and decisions</b> of an LLM-maintained wiki (Obsidian, Karpathy pattern). You answer and decide, Claude Code works the answers in. Checked transactions, sealed decision register, zero dependencies. <a href="https://medium.com/@christopherramm/my-second-brain-has-a-cockpit-now-claude-does-the-driving-865bc6f4144b">Article</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/rammc/data360-credit-calculator">data360-credit-calculator</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/data360-credit-calculator?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/HTML-orange?style=flat&labelColor=111820" alt="HTML" />
-        <img src="https://img.shields.io/badge/MIT-License-green?style=flat&labelColor=111820" alt="MIT License" />
-      </p>
-      <p>Open-source Salesforce <b>Data 360 credit consumption estimator</b> with AI-powered configuration. Single-file static app, deployable to any host.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚛️ <a href="https://github.com/rammc/sf-react-pipeline-kanban">sf-react-pipeline-kanban</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/sf-react-pipeline-kanban?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black&labelColor=111820" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white&labelColor=111820" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/MIT-License-green?style=flat&labelColor=111820" alt="MIT License" />
-      </p>
-      <p><b>Sales Pipeline Kanban</b> built with React on Salesforce Multi-Framework (Beta). Teaching repo for LWC devs new to React: drag-and-drop, weighted forecast, inline edit.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/rammc/agentforce-grounding-demo">agentforce-grounding-demo</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/agentforce-grounding-demo?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/Apex-1798c1?style=flat&labelColor=111820" alt="Apex" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white&labelColor=111820" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/MIT-License-green?style=flat&labelColor=111820" alt="MIT License" />
-      </p>
-      <p>End-to-end comparison of two Agentforce grounding strategies: <b>Data Library vs. Hybrid Vector Search</b>. Eval harness, live-demo runbook, real architectural learnings.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/rammc/salesforce-agent-script">salesforce-agent-script</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/salesforce-agent-script?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/Claude-Skill-4A9EE5?style=flat&labelColor=111820" alt="Claude Skill" />
-        <img src="https://img.shields.io/badge/MIT-License-green?style=flat&labelColor=111820" alt="MIT License" />
-      </p>
-      <p>A <b>Claude Skill</b> with accurate, source-grounded knowledge of Salesforce Agentforce Agent Script: syntax, patterns, antipatterns.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.com/rammc/TDX-2026-Salesforce-DevOps-Multi-Org">TDX-2026-Salesforce-DevOps-Multi-Org</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/TDX-2026-Salesforce-DevOps-Multi-Org?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/Apex-1798c1?style=flat&labelColor=111820" alt="Apex" />
-        <img src="https://img.shields.io/badge/TDX_2026-orange?style=flat&labelColor=111820" alt="TDX 2026" />
-      </p>
-      <p>Companion repo for my <b>TDX 2026 session</b> on DevOps strategy for multi-org Salesforce: Package-Based and Repo-Driven delivery matrices.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💓 <a href="https://github.com/rammc/orgpulse">orgpulse</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/orgpulse?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/JavaScript-yellow?style=flat&labelColor=111820" alt="JavaScript" />
-      </p>
-      <p><b>OrgPulse</b>: Salesforce org performance analysis tool. Signal mapping, recommendations engine, and architectural assessments.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 <a href="https://github.com/rammc/sf-quality-search-lwc">sf-quality-search-lwc</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/sf-quality-search-lwc?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/LWC-00a1e0?style=flat&labelColor=111820" alt="LWC" />
-        <img src="https://img.shields.io/badge/Apex-1798c1?style=flat&labelColor=111820" alt="Apex" />
-      </p>
-      <p><b>High-confidence customer lookup LWC</b> that bypasses record-level sharing in a controlled way: audit logging and test coverage included.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖼️ <a href="https://github.com/rammc/openai-image-mcp">openai-image-mcp</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/openai-image-mcp?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/Python-3572A5?style=flat&logo=python&logoColor=white&labelColor=111820" alt="Python" />
-        <img src="https://img.shields.io/badge/MCP-server-4A9EE5?style=flat&labelColor=111820" alt="MCP" />
-      </p>
-      <p><b>MCP server</b> that exposes OpenAI image generation as tools for Claude Code and Claude Desktop.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/rammc/cap-de-mfg-awt-demo">cap-de-mfg-awt-demo</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/cap-de-mfg-awt-demo?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/Apex-1798c1?style=flat&labelColor=111820" alt="Apex" />
-        <img src="https://img.shields.io/badge/Manufacturing_Cloud-orange?style=flat&labelColor=111820" alt="Manufacturing Cloud" />
-      </p>
-      <p><b>VerdantBot</b>: Manufacturing Cloud field-service demo built for Agentforce World Tour Frankfurt. Components kept generic for reuse in other demos.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👑 <a href="https://github.com/rammc/segment-hunter">segment-hunter</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/rammc/segment-hunter?style=flat&logo=github&logoColor=white&color=4A9EE5&labelColor=111820" alt="Stars" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black&labelColor=111820" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white&labelColor=111820" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white&labelColor=111820" alt="Cloudflare Workers" />
-      </p>
-      <p><b>Strava KOM hunter</b>: scores segments against your own power curve to show where an attack is realistic. AI tactics &amp; training plans, bilingual UI (DE/EN). React on GitHub Pages, Cloudflare Worker as Strava proxy.</p>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
-</table>
+25+ sessions and interviews at Dreamforce, TDX, World Tour, DevOps Dreamin and community events since 2022.
 
-## Speaking & Thought Leadership
-
-25+ sessions & interviews at Dreamforce, TDX, World Tour, DevOps Dreamin and community events since 2022.
-
-**Upcoming:**
-- **Governing AI at Enterprise Scale** · Dreamforce 2026
-
-**Recent highlights:**
+- **Design a DevOps Strategy for Multi-Org Implementations** · Dreamforce 2026 · [repo](https://github.com/rammc/Dreamforce-2026-Salesforce-DevOps-Multi-Org)
 - **Automate UI Testing with AI and UTAM** · Apex Hours 2026 · [repo](https://github.com/svierk/salesforce-utam-e2e-testing)
 - **Drawing the Unseen: How to Diagram AI in Your Salesforce Architecture** · Architect Dreamin' Helsinki 2026 · [repo](https://github.com/rammc/drawing-the-unseen)
-- **Multi-Org Data Sync at Scale** · TDX 2026 · [repo](https://github.com/rammc/TDX-2026-Salesforce-DevOps-Multi-Org)
-- **Overcoming Agentforce Antipatterns** · Odaseva Data Innovation Forum 2025 · [video](https://m.youtube.com/watch?v=e3gza8CW_t0)
 
-→ Full list at [cramm.dev/speaking](https://cramm.dev/speaking.html)
-
-## Writing
-
-Regular contributor to [Capgemini Salesforce Architects](https://medium.com/capgemini-salesforce-architects) on Medium.
-
-**Recent articles** (auto-updated daily):
+Recent articles:
 <!-- BLOG-POST-LIST:START -->
 - [I narrated a Salesforce demo with my own AI voice. Four things I learned.](https://medium.com/@christopherramm/i-narrated-a-salesforce-demo-with-my-own-ai-voice-four-things-i-learned-9a90dc63c027?source=rss-80d5df018693------2)
 - [GitHub Agentic Workflows: when the test pipeline tells you what actually broke](https://medium.com/capgemini-salesforce-architects/github-agentic-workflows-when-the-test-pipeline-tells-you-what-actually-broke-ecfe01ef6a55?source=rss-80d5df018693------2)
-- [My Second Brain Has a Cockpit Now. Claude Does the Driving.](https://medium.com/@christopherramm/my-second-brain-has-a-cockpit-now-claude-does-the-driving-865bc6f4144b?source=rss-80d5df018693------2)
-- [The Salesforce CoE in 2026: What Changes in the Age of AI](https://medium.com/capgemini-salesforce-architects/the-salesforce-coe-in-2026-what-changes-in-the-age-of-ai-20ea565854b1?source=rss-80d5df018693------2)
-- [I Stopped Taking Notes. Claude Code Now Maintains My Second Brain.](https://medium.com/@christopherramm/i-stopped-taking-notes-claude-code-now-maintains-my-second-brain-4a74f7c3ab05?source=rss-80d5df018693------2)<!-- BLOG-POST-LIST:END -->
+- [My Second Brain Has a Cockpit Now. Claude Does the Driving.](https://medium.com/@christopherramm/my-second-brain-has-a-cockpit-now-claude-does-the-driving-865bc6f4144b?source=rss-80d5df018693------2)<!-- BLOG-POST-LIST:END -->
 
-→ Full list at [cramm.dev/speaking](https://cramm.dev/speaking.html#writing)
+[All talks and articles →](https://cramm.dev/speaking.html)
 
-## Architect Community
-
-Leading the Salesforce Technical Architect community at Capgemini Germany: coaching architects on their path to CTA certification, facilitating mock review boards, and growing the next generation of technical leaders.
-
-## Tech I work with
-
-<details open>
-<summary><b>Enterprise</b></summary>
-
-Salesforce Platform · Apex · LWC · OmniStudio · Data Cloud · Agentforce · Marketing Cloud · Service Cloud · Sales Cloud · Salesforce DevOps (Copado, Gearset, sf CLI) · Multi-Org Architecture · CI/CD · Well-Architected Framework
-
-</details>
-
-<details open>
-<summary><b>Native</b></summary>
-
-Swift · SwiftUI · SwiftData · Kotlin · Jetpack Compose · watchOS · CoreBluetooth · HealthKit · WidgetKit · App Intents
-
-</details>
-
-<details>
-<summary><b>Web & Tooling</b></summary>
-
-HTML · CSS · JavaScript · TypeScript · React · GitHub Pages · GitHub Actions · Claude Code · Mermaid
-
-</details>
 ---
 
-<div align="center">
-
-💬 **Open to speaking engagements & CTA mentoring**: reach me on [LinkedIn](https://www.linkedin.com/in/cramm/)
-
-📍 Berlin &nbsp;·&nbsp; 🏃 Runner &nbsp;·&nbsp; 🚴 Cyclist &nbsp;·&nbsp; ⚽ FC Bayern since forever
-
-</div>
+Open to speaking engagements and CTA mentoring: [LinkedIn](https://www.linkedin.com/in/cramm/) · Berlin
